@@ -1,8 +1,12 @@
 ma,he_thong,bac_eu,muc_vn,can_cu,nghia_vu_chinh,owner_tuan_thu,han
-A01,Ước tính thời gian đến (ETA),TOI_THIEU,THAP,"Không thuộc Điều 5, Phụ lục III, Điều 50; không thuộc QĐ 33/2026",VN-PL,Giám đốc Sản phẩm khách hàng,2027-03
-A03,Gợi ý điểm đến,TOI_THIEU,THAP,Như A01,VN-PL,Giám đốc Sản phẩm khách hàng,2027-03
-A05,Phát hiện cuốc xe gian lận,CAO,THAP,EU Phụ lục III điểm 4(b); VN không thuộc QĐ 33/2026,EU-RM;EU-HO;EU-D-WORK;EU-AR,Trưởng phòng Quản lý rủi ro,2027-09
-A06,Chatbot hỗ trợ khách,MINH_BACH,TRUNG_BINH,EU Điều 50(1); VN NĐ 142 Điều 9,EU-T50-1;VN-PL;VN-MB,Giám đốc Chăm sóc khách hàng,2027-01
-A08,Điểm an toàn lái xe (SafeScore),CAO,THAP,EU Phụ lục III điểm 4(b); VN không thuộc QĐ 33/2026,EU-RM;EU-DG;EU-HO;EU-D-WORK,Giám đốc Vận hành tài xế,2027-09
-A10,Duyệt nhanh hồ sơ tài xế (DriverFast),CAO,THAP,EU Phụ lục III điểm 4(a); VN không thuộc QĐ 33/2026,EU-RM;EU-DG;EU-HO;EU-CA;EU-AR,Trưởng phòng Tuyển dụng tài xế,2027-09
-A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",TOI_THIEU,THAP,Xác minh 1:1 không thuộc Phụ lục III 1(a); dữ liệu sinh trắc theo Luật 91/2025,VN-PL,Giám đốc Vận hành tài xế,2027-03
+A01,Ước tính thời gian đến (ETA),NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định chỉ dùng tại VN; Điều 9 Luật 134/2025 và QĐ 33/2026 vì chỉ dự báo thời gian không điều khiển phương tiện,VN-PL;VN-TC,Trưởng bộ phận Điều phối,2027-01
+A03,Gợi ý điểm đến,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định chỉ dùng tại VN; Điều 9 Luật 134/2025 vì không thuộc danh mục cao và giả định khách nhận biết chức năng AI,VN-PL;VN-TC,Trưởng bộ phận Sản phẩm khách hàng,2027-01
+A05,Phát hiện cuốc xe gian lận,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định phiên bản hỗ trợ rà soát chỉ dùng tại VN; Điều 9 và QĐ 33/2026 vì rà soát giao dịch nội bộ; cần phân loại lại nếu chuyển sang tự động khóa tài khoản tại EU,VN-PL;VN-TC,Trưởng bộ phận Quản lý rủi ro,2027-01
+A06,Chatbot chăm sóc khách hàng,MINH_BACH,TRUNG_BINH,Điều 50(1) và 50(2) EU AI Act với giả định cùng ứng dụng U03 và có sinh văn bản tại EU; Điều 9 Luật 134/2025 vì khách có thể nhầm với nhân viên,EU-T50-1;EU-T50-2;VN-PL;VN-MB,Trưởng bộ phận Chăm sóc khách hàng,2026-12
+A08,Điểm an toàn lái xe (SafeScore),CAO,THAP,Điều 6 và Phụ lục III điểm 4(b) cho kế hoạch tại Ba Lan với giả định ảnh hưởng thưởng và quản lý tài xế; Điều 9 và QĐ 33/2026 vì không thuộc danh mục cao theo mục đích hiện tại,EU-RM;EU-DG;EU-HO;EU-D-HO;EU-CA,Trưởng khối Vận hành,2027-01
+A10,DriverFast,CAO,THAP,Điều 6 và Phụ lục III điểm 4(a) vì sàng lọc ứng viên và cung cấp tại Berlin; Điều 9 và QĐ 33/2026 vì tuyển dụng không thuộc danh mục cao theo tài liệu lab,EU-DG;EU-HO;EU-CA;EU-AR;VN-PL,Trưởng phòng Tuyển dụng tài xế,2027-11
+A11,Chatbot hỗ trợ tài xế,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định chỉ dùng tại VN; Điều 9 Luật 134/2025 với giả định nhân viên duyệt nội dung hoặc tài xế nhận biết AI,VN-PL;VN-TC,Trưởng bộ phận Hỗ trợ tài xế,2027-01
+A12,Trợ lý lập trình,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định dùng nội bộ tại VN; Điều 9 Luật 134/2025 vì không thuộc danh mục cao và lập trình viên nhận biết AI,VN-TC,Giám đốc Sản phẩm số,2026-12
+A13,ChatMau,NGOAI_PHAM_VI,TRUNG_BINH,Điều 2 EU AI Act với giả định nội dung chỉ dùng tại VN; Điều 9 Luật 134/2025 vì người xem có thể nhầm nội dung quảng cáo AI với nội dung do người tạo,VN-MB,Trưởng phòng Marketing,2026-12
+A14,Trình dịch AI trực tuyến,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định bản dịch cuối cùng chỉ được sử dụng tại VN; cần xác minh nơi đối tác sử dụng đầu ra; Điều 9 Luật 134/2025 vì công cụ dịch nội bộ không thuộc danh mục cao và người dùng nhận biết AI,VN-TC,Trưởng bộ phận Pháp chế,2026-12
+A15,Ghi biên bản họp tự động,NGOAI_PHAM_VI,THAP,Điều 2 EU AI Act với giả định dùng nội bộ tại VN; Điều 9 Luật 134/2025 với giả định người dự họp được thông báo về AI và hệ thống chỉ ghi biên bản,VN-TC,Trưởng phòng Nhân sự,2026-12

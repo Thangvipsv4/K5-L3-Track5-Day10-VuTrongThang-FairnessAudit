@@ -5,8 +5,8 @@
 
 | Nhóm | Số người | Số được duyệt | Tỷ lệ duyệt | Số đủ điều kiện | Số đủ điều kiện được duyệt | TPR |
 |---|---|---|---|---|---|---|
-| Nam | … | … | … | … | … | … |
-| Nữ | … | … | … | … | … | … |
+| Nam | 10 | 5 | 0.50 | 5 | 5 | 1.00 |
+| Nữ | 10 | 5 | 0.50 | 8 | 5 | 0.625 |
 
-- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: …
-- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: …
+- Theo tỷ lệ duyệt ngang nhau, mô hình có công bằng không, vì sao: Có. Mỗi nhóm duyệt năm trong mười hồ sơ, tỷ số tỷ lệ duyệt bằng một.
+- Theo cơ hội ngang nhau (TPR), mô hình có công bằng không, vì sao: Không. Nam đủ điều kiện được duyệt cả năm, nữ chỉ năm trong tám. Ba phụ nữ đủ điều kiện mất cơ hội.
